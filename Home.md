@@ -22,3 +22,7 @@ install\ThinkSNS.sql
 4）数据变动SQL
 
 所有数据库变动，保存一个单独 SQL 文件，放入 install 目录，以 .sql 结尾
+
+5）代码规范
+
+多写备注，多记日志
