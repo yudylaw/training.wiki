@@ -26,3 +26,7 @@ install\ThinkSNS.sql
 5）代码规范
 
 多写备注，多记日志
+
+6) 调试
+
+使用 thinkphp 的 dump 函数, 打印数据
